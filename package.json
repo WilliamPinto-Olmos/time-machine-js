@@ -28,6 +28,14 @@
     "date",
     "manipulation"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WilliamPinto-Olmos/time-machine-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WilliamPinto-Olmos/time-machine-js/issues"
+  },
+  "homepage": "https://github.com/WilliamPinto-Olmos/time-machine-js#readme",
   "author": "",
   "license": "MIT",
   "devDependencies": {
